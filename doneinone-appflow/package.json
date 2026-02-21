@@ -1,0 +1,20 @@
+{
+  "name": "doneinone-app",
+  "version": "1.0.0",
+  "description": "Done In One® Patient Mobile App",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Build complete - plain HTML/CSS/JS'",
+    "sync": "npx cap sync",
+    "open:ios": "npx cap open ios",
+    "open:android": "npx cap open android",
+    "serve": "npx cap serve"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/ios": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {}
+}
